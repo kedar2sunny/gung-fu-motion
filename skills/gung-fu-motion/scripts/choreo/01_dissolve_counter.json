@@ -1,0 +1,13 @@
+{"fps": 24, "gap": 1.2, "offset": 0.18, "waist_lead": 3, "end": 48,
+ "A": [{"f": 0, "stance": "chung_sik", "lead": "L", "L": "guard", "R": "guard", "waist": 0},
+      {"f": 5, "stance": "chung_sik", "waist": 18, "L": "guard", "R": "hip"},
+      {"f": 13, "stance": "gung_bo", "move": 0.38, "waist": -28, "L": "opp:head-0.30", "R": "hip"},
+      {"f": 19, "stance": "gung_bo", "move": 0.42, "waist": -34, "lean": 8, "L": [0.62, 0.22, 1.62], "R": "hip"},
+      {"f": 25, "stance": "gung_bo", "move": 0.4, "waist": -24, "lean": -4, "L": [0.55, 0.28, 1.55], "R": "hip"},
+      {"f": 32, "stance": "chung_sik", "move": 0.3, "waist": -10, "lean": -8, "L": "guard", "R": "guard"}],
+ "B": [{"f": 0, "stance": "chung_sik", "lead": "R", "L": "guard", "R": "guard", "waist": 0},
+      {"f": 9, "stance": "chung_sik", "waist": 0, "R": "guard"},
+      {"f": 14, "stance": "hui_bo", "waist": 26, "R": "opp:wrist_L"},
+      {"f": 19, "stance": "hui_bo", "waist": 32, "R": "opp:wrist_L"},
+      {"f": 25, "stance": "chung_sik", "move": 0.05, "waist": 22, "R": "opp:head-0.10", "L": "guard"},
+      {"f": 34, "stance": "chung_sik", "move": 0.05, "waist": 18, "R": [0.5, -0.02, 1.45]}]}
