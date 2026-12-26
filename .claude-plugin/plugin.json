@@ -1,0 +1,8 @@
+{
+  "name": "gung-fu-motion",
+  "version": "0.1.0",
+  "description": "Believable martial arts movement for Blender and AI video tools",
+  "author": { "name": "kedar2sunny" },
+  "repository": "https://github.com/kedar2sunny/gung-fu-motion",
+  "license": "MIT"
+}
