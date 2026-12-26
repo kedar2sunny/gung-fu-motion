@@ -1,0 +1,12 @@
+{
+  "name": "gung-fu-motion",
+  "description": "Martial arts movement skill for Blender and AI video tools",
+  "owner": { "name": "kedar2sunny" },
+  "plugins": [
+    {
+      "name": "gung-fu-motion",
+      "source": "./",
+      "description": "Believable martial arts movement for Blender and AI video tools"
+    }
+  ]
+}

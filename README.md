@@ -16,7 +16,14 @@ A [Claude Code](https://claude.com/claude-code) skill for believable martial art
 
 ## Install
 
-Copy `skills/gung-fu-motion` into `~/.claude/skills/`, then ask Claude for a fight scene, a stance or a training montage.
+In Claude Code:
+
+```text
+/plugin marketplace add kedar2sunny/gung-fu-motion
+/plugin install gung-fu-motion@gung-fu-motion
+```
+
+Or copy `skills/gung-fu-motion` into `~/.claude/skills/`. Then ask Claude for a fight scene, a stance or a training montage.
 
 ## Previz without Claude
 
@@ -27,8 +34,16 @@ blender -b --factory-startup -P scripts/fight_previz.py -- --choreo scripts/chor
 
 Tested on Blender 5.2, Windows. See [blender.md](skills/gung-fu-motion/references/blender.md) for the JSON format.
 
+## Contribute
+
+New fight exchanges are one small JSON file each, and several are waiting to be made. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Source and credit
 
 Movement principles are summarised in original wording from *Chinese Gung Fu: The Philosophical Art of Self-Defense* by Bruce Lee (1963). No text, photos or drawings from the book are included. Buy the book for the real thing. This project is unofficial and is not affiliated with or endorsed by Bruce Lee Enterprises or the publisher.
 
 For animation and fiction only, not self-defence instruction.
+
+## License
+
+[MIT](LICENSE)
